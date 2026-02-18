@@ -1,2 +1,3 @@
-# fresh-bites-49
-Exported from Caffeine project: FRESH BITES 49
+## FRESH BITES 49
+
+To run app build and run docker image: `docker build -t app . docker run -it --network host app`

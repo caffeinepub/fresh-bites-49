@@ -1,0 +1,168 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "FRESH BITES 49 — single-page premium marketing site",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Build a modern, responsive single-page marketing layout with premium green/white/soft-orange branding and short professional copy.",
+      "acceptanceCriteria": [
+        "The site renders as a single page with clearly separated sections (Hero, Price highlight, Menu, Contact).",
+        "Visual design consistently uses a green/white/soft-orange palette with premium spacing and typography; avoid other dominant colors.",
+        "All sections are responsive and look good on common mobile widths (e.g., 375px) and desktop widths (e.g., 1280px).",
+        "All user-facing text is in English and matches the requested short/professional tone."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "create",
+          "description": "Create the single-page structure with clearly separated sections (Hero, Price highlight, Menu, Contact) and premium responsive layout styling using Tailwind and composed shadcn-ui primitives where appropriate. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "create",
+          "description": "Define the global theme styling (Tailwind base/components/utilities) and set CSS variables to align with the requested green/white/soft-orange premium palette and typography defaults."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Implement the Hero section with the required fruit background image, exact tagline, and exact description with readable overlay.",
+      "acceptanceCriteria": [
+        "Hero displays the exact tagline and description text provided.",
+        "Hero background uses a fruit-themed image (not a flat color) with legible text overlay (contrast/overlay applied as needed).",
+        "Hero content is vertically and horizontally well-aligned and remains readable on mobile."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/sections/HeroSection.tsx",
+          "operation": "create",
+          "description": "Create the Hero section component using the static background image at frontend/public/assets/generated/fresh-fruit-hero-bg.dim_1920x1080.png, render the exact tagline “Healthy Taste at Just ₹49” and the exact description text, and apply an overlay/contrast treatment for readability. Use shadcn-ui Button (for CTA placement if included here) and/or Card as needed by composing existing components. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire HeroSection into the single-page layout near the top and ensure responsive spacing/typography for mobile and desktop."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Add a bold price highlight section showing the exact text “Only ₹49 per Box”.",
+      "acceptanceCriteria": [
+        "The section contains the exact text “Only ₹49 per Box”.",
+        "The price highlight is visually emphasized (e.g., larger typography, strong weight, premium card/badge styling) without harming readability."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/sections/PriceHighlightSection.tsx",
+          "operation": "create",
+          "description": "Create a visually emphasized price highlight section that prominently displays the exact text “Only ₹49 per Box”, using premium styling (e.g., card/badge look) by composing shadcn-ui Card/Badge primitives as available. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire PriceHighlightSection into the single-page flow beneath the Hero section."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Add a Menu section listing exactly one item: “Single Fruit Salad Box – ₹49”.",
+      "acceptanceCriteria": [
+        "Menu section contains exactly one item with the exact text “Single Fruit Salad Box – ₹49”.",
+        "Menu layout remains clean and readable on mobile (no overflow or cramped alignment)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/sections/MenuSection.tsx",
+          "operation": "create",
+          "description": "Create the Menu section that renders exactly one menu line item with the exact text “Single Fruit Salad Box – ₹49”, using a clean responsive layout and optionally composing shadcn-ui Card/List-like primitives. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire MenuSection into the single-page layout below the price highlight section."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Add an “Order Now” WhatsApp CTA using wa.me, with the phone number configurable from a single frontend constant/config.",
+      "acceptanceCriteria": [
+        "Clicking/tapping “Order Now” opens WhatsApp (or WhatsApp Web) using a wa.me link.",
+        "The WhatsApp phone number is not hard-coded in multiple places; it is configurable from one constant/config location.",
+        "If a placeholder number is used, it is clearly marked in code for later replacement."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/siteConfig.ts",
+          "operation": "create",
+          "description": "Add a single clearly-located configuration module containing a clearly-marked placeholder WhatsApp phone number constant (for later replacement) and helper(s) to build the wa.me URL."
+        },
+        {
+          "path": "frontend/src/components/OrderNowButton.tsx",
+          "operation": "create",
+          "description": "Create a reusable “Order Now” button component that builds a wa.me link from frontend/src/siteConfig.ts and opens it (new tab/window as appropriate). Compose shadcn-ui Button for consistent styling. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Place and wire the OrderNowButton into the page (e.g., in the Hero and/or near the Menu/Contact area) while keeping the site single-page and responsive."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Add a Contact section showing a configurable phone number and Instagram link with placeholders, sourced from a single frontend constant/config.",
+      "acceptanceCriteria": [
+        "Contact section displays a phone number and an Instagram link (both may be placeholders).",
+        "Phone number and Instagram URL/handle are configurable from one constant/config location.",
+        "Instagram link opens in a new tab and uses safe link attributes (e.g., rel=\"noreferrer\")."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/siteConfig.ts",
+          "operation": "modify",
+          "description": "Extend the single configuration location to include clearly-marked placeholder contact phone number and Instagram URL/handle values used by the Contact section."
+        },
+        {
+          "path": "frontend/src/components/sections/ContactSection.tsx",
+          "operation": "create",
+          "description": "Create a Contact section that reads phone/Instagram values from frontend/src/siteConfig.ts, renders a clickable Instagram link opening in a new tab with safe rel attributes, and uses clean responsive layout. Compose shadcn-ui primitives (e.g., Card) if helpful. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire ContactSection into the bottom of the single-page layout and ensure spacing/typography remain readable on mobile."
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Include the required generated static images under frontend/public/assets/generated and use them in the UI without any backend delivery.",
+      "acceptanceCriteria": [
+        "New images are present in frontend/public/assets/generated with the exact filenames specified in imageRequirements.required.",
+        "Hero section uses the generated fruit background image from static assets.",
+        "No backend endpoints are added/used for image delivery."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/assets/generated/fresh-fruit-hero-bg.dim_1920x1080.png",
+          "operation": "create",
+          "description": "Add the generated static hero background image asset at the exact required path/filename for use by the Hero section."
+        },
+        {
+          "path": "frontend/public/assets/generated/fresh-bites-49-wordmark.dim_800x200.png",
+          "operation": "create",
+          "description": "Add the generated wordmark logo asset at the exact required path/filename for use in the UI (e.g., Hero/header branding)."
+        },
+        {
+          "path": "frontend/src/components/sections/HeroSection.tsx",
+          "operation": "modify",
+          "description": "Wire frontend/public/assets/generated/fresh-fruit-hero-bg.dim_1920x1080.png as the Hero background and incorporate frontend/public/assets/generated/fresh-bites-49-wordmark.dim_800x200.png as premium brand mark within the Hero content (or top branding area), ensuring responsive sizing and contrast."
+        }
+      ]
+    }
+  ]
+}

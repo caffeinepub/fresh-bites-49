@@ -1,0 +1,115 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Build a premium, modern, mobile-friendly business website for the fruit salad brand “FRESH BITES 49”, using a clean fresh palette (green/white/soft orange) and short professional content targeted to local customers.",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Fresh fruit close-up background photo/illustration with clean premium look (fresh-fruit-hero-bg.dim_1920x1080.png)\n- Minimal premium wordmark logo text for “FRESH BITES 49” in green/soft orange on transparent background (fresh-bites-49-wordmark.dim_800x200.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-modern-mobile-friendly-single-page-marketing-website-for-the-fruit-salad-brand-fresh-bites-49-with-a-clean-fresh-slightly-premium-visual-theme-using-green-white-and-soft-orange-as-the-primary-palette-keep-all-on-page-copy-short-and-professional-targeting-local-customers",
+      "title": "Create a modern, mobile-friendly, single-page marketing website for the fruit salad brand “FRESH BITES 49” with a clean, fresh, slightly premium visual theme using green, white, and soft orange as the primary palette. Keep all on-page copy short and professional, targeting local customers.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-hero-section-that-includes-1-a-fresh-fruit-background-image-2-the-tagline-healthy-taste-at-just-49-and-3-the-short-description-fresh-hygienic-and-delicious-fruit-salad-boxes-made-daily-with-high-quality-fruits",
+      "title": "Implement a Hero section that includes: (1) a fresh-fruit background image, (2) the tagline “Healthy Taste at Just ₹49”, and (3) the short description “Fresh, hygienic, and delicious fruit salad boxes made daily with high-quality fruits.”",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-bold-eye-catching-price-highlight-section-that-prominently-displays-the-text-only-49-per-box",
+      "title": "Add a bold, eye-catching price highlight section that prominently displays the text “Only ₹49 per Box”.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-menu-section-that-lists-the-single-item-single-fruit-salad-box-49",
+      "title": "Add a Menu section that lists the single item “Single Fruit Salad Box – ₹49”.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-an-order-now-call-to-action-button-that-opens-whatsapp-whatsapp-enabled-implement-the-whatsapp-url-using-the-standard-wa-me-format-and-keep-the-phone-number-configurable-via-a-single-clearly-located-frontend-constant-config-use-a-placeholder-number-until-the-real-number-is-provided",
+      "title": "Add an “Order Now” call-to-action button that opens WhatsApp (WhatsApp-enabled). Implement the WhatsApp URL using the standard wa.me format and keep the phone number configurable via a single clearly-located frontend constant/config (use a placeholder number until the real number is provided).",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-contact-section-that-includes-a-phone-number-and-an-instagram-link-because-the-user-did-not-provide-actual-values-use-clearly-marked-placeholders-and-keep-both-values-configurable-via-a-single-clearly-located-frontend-constant-config",
+      "title": "Add a Contact section that includes a phone number and an Instagram link. Because the user did not provide actual values, use clearly marked placeholders and keep both values configurable via a single clearly-located frontend constant/config.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-generate-and-include-required-static-image-assets-stored-under-frontend-public-assets-generated-and-use-them-in-the-ui-do-not-serve-images-through-the-backend",
+      "title": "Generate and include required static image assets (stored under frontend/public/assets/generated) and use them in the UI. Do not serve images through the backend.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create overall site design/theme for FRESH BITES 49 (clean, fresh, slightly premium) using green, white, and soft orange colors",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Add Hero section with fresh fruit background and tagline “Healthy Taste at Just ₹49” plus short description copy",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Add bold, eye-catching price highlight section: “Only ₹49 per Box”",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Add Menu section listing “Single Fruit Salad Box – ₹49”",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Add “Order Now” button with WhatsApp-enabled link/action",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Add Contact section including phone number and Instagram link",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Ensure site is mobile-friendly/responsive, modern, simple, and attractive for local customers with short professional content",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "FRESH BITES 49",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

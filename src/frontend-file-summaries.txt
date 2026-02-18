@@ -1,0 +1,13 @@
+{
+  "frontend/src/App.tsx": "Main application component that composes all sections (Hero, Price Highlight, Menu, Contact) and Footer into a single-page layout for the FRESH BITES 49 website.",
+  "frontend/src/siteConfig.ts": "Centralized configuration file containing all contact information (WhatsApp, phone, Instagram), business details, and helper functions for generating URLs with clearly marked placeholders for easy updates.",
+  "frontend/src/components/OrderNowButton.tsx": "Reusable button component that opens WhatsApp with a pre-filled message using the wa.me link format, composed with shadcn Button and MessageCircle icon.",
+  "frontend/src/components/sections/HeroSection.tsx": "Hero section featuring the fruit background image, brand wordmark logo, tagline \"Healthy Taste at Just ₹49\", description text, and prominent Order Now CTA with decorative wave divider.",
+  "frontend/src/components/sections/PriceHighlightSection.tsx": "Bold price highlight section displaying \"Only ₹49 per Box\" in large typography within a premium card with hover effects and special offer badge.",
+  "frontend/src/components/sections/MenuSection.tsx": "Menu section showcasing the single fruit salad box item with price, feature list (fresh fruits, hygiene, quality), and integrated Order Now button.",
+  "frontend/src/components/sections/ContactSection.tsx": "Contact section with two cards displaying phone number (clickable tel: link) and Instagram handle (opens in new tab with safe rel attributes).",
+  "frontend/src/components/Footer.tsx": "Footer component with copyright notice and required caffeine.ai attribution link with UTM tracking parameters using dynamic year and hostname-based app identifier.",
+  "frontend/src/index.css": "Global styles defining the OKLCH color system with fresh green primary (#55% lightness, 0.18 chroma, 145° hue), soft orange accent, and complete light/dark mode theme tokens.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending the theme with custom border radius values (xl, 2xl, 3xl), soft shadows, and Inter font family for clean modern typography.",
+  "frontend/src/hooks/useQueries.ts": "Placeholder file for React Query hooks, currently empty as the static marketing site requires no backend data integration."
+}

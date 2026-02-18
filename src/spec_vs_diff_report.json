@@ -1,0 +1,88 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-15T05:00:54.173Z",
+  "summary": "Single-page layout with Hero, Price Highlight, Menu, and Contact sections is implemented with centralized config for WhatsApp/phone/Instagram and use of the specified hero/wordmark image paths. However, required static image assets are not evidenced as added, and some copy/text acceptance criteria require exact strings that are not present verbatim in the rendered markup. Several unrequested features/files were also added (backend stub, Internet Identity/actor hooks, caffeine.ai footer attribution).",
+  "missing_requirements": [
+    {
+      "id": "REQ-3",
+      "requirement": "Price highlight section must contain the exact text “Only ₹49 per Box”.",
+      "reason": "The section renders the phrase split across elements as “Only {siteConfig.price}” and a separate “per Box”, so the exact contiguous string “Only ₹49 per Box” is not evidenced.",
+      "evidence": [
+        "frontend/src/components/sections/PriceHighlightSection.tsx"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "requirement": "Menu section must contain exactly one item with the exact text “Single Fruit Salad Box – ₹49”.",
+      "reason": "The menu item title and price are displayed as separate elements (“Single Fruit Salad Box” and “{siteConfig.price}”) and do not show the exact combined string with an en dash and price.",
+      "evidence": [
+        "frontend/src/components/sections/MenuSection.tsx",
+        "frontend/src/siteConfig.ts"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "requirement": "Generate and include required static image assets under frontend/public/assets/generated with the exact filenames specified; use them in the UI and do not serve images through the backend.",
+      "reason": "UI references the required filenames, but the diff summary does not show any added files under frontend/public/assets/generated, so the presence of the actual image assets is not evidenced.",
+      "evidence": [
+        "frontend/src/components/sections/HeroSection.tsx"
+      ]
+    }
+  ],
+  "hallucinated_features": [
+    {
+      "description": "Added/changed backend actor file (empty Motoko actor).",
+      "reason": "Backend changes were explicitly not required; adding backend/main.mo is not requested by any REQ.",
+      "evidence": [
+        "backend/main.mo"
+      ]
+    },
+    {
+      "description": "Internet Identity authentication provider and identity-aware actor hook setup (auth client, delegation identity, actor recreation, React Query invalidation).",
+      "reason": "Authentication is not required for this marketing site; BuildRequest only constrained auth choice if introduced, but did not request adding auth plumbing.",
+      "evidence": [
+        "frontend/src/main.tsx",
+        "frontend/src/hooks/useInternetIdentity.ts",
+        "frontend/src/hooks/useActor.ts"
+      ]
+    },
+    {
+      "description": "Footer with caffeine.ai attribution link and tracking parameters.",
+      "reason": "No requirement requested a footer or third-party attribution/UTM link.",
+      "evidence": [
+        "frontend/src/components/Footer.tsx"
+      ]
+    },
+    {
+      "description": "Menu item feature list (fresh seasonal fruits, hygiene, etc.) beyond listing the single item/price.",
+      "reason": "REQ-4 only requests listing the single item text; additional feature bullets are not requested.",
+      "evidence": [
+        "frontend/src/components/sections/MenuSection.tsx"
+      ]
+    }
+  ],
+  "confidence": 0.74,
+  "changed_files": [
+    "all_files_summary.json",
+    "backend/main.mo",
+    "frontend-file-summaries.txt",
+    "frontend/index.css",
+    "frontend/index.html",
+    "frontend/src/App.tsx",
+    "frontend/src/components/Footer.tsx",
+    "frontend/src/components/OrderNowButton.tsx",
+    "frontend/src/components/sections/ContactSection.tsx",
+    "frontend/src/components/sections/HeroSection.tsx",
+    "frontend/src/components/sections/MenuSection.tsx",
+    "frontend/src/components/sections/PriceHighlightSection.tsx",
+    "frontend/src/hooks/useActor.ts",
+    "frontend/src/hooks/useInternetIdentity.ts",
+    "frontend/src/hooks/useQueries.ts",
+    "frontend/src/index.css",
+    "frontend/src/main.tsx",
+    "frontend/src/siteConfig.ts",
+    "frontend/tailwind.config.js",
+    "project_state.json"
+  ]
+}

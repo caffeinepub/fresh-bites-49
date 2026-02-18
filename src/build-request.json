@@ -1,0 +1,165 @@
+{
+  "kind": "build_request",
+  "title": "Single-page premium business website for “FRESH BITES 49”",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a modern, mobile-friendly, single-page marketing website for the fruit salad brand “FRESH BITES 49” with a clean, fresh, slightly premium visual theme using green, white, and soft orange as the primary palette. Keep all on-page copy short and professional, targeting local customers.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Create a premium and modern business website for a fruit salad brand named “FRESH BITES 49”.",
+          "Theme should look clean, fresh, and slightly premium using green, white, and soft orange colors.",
+          "Make it mobile-friendly, modern, simple, and attractive for local customers.",
+          "Keep the content short and professional."
+        ]
+      },
+      "acceptanceCriteria": [
+        "The site renders as a single page with clearly separated sections (Hero, Price highlight, Menu, Contact).",
+        "Visual design consistently uses a green/white/soft-orange palette with premium spacing and typography; avoid other dominant colors.",
+        "All sections are responsive and look good on common mobile widths (e.g., 375px) and desktop widths (e.g., 1280px).",
+        "All user-facing text is in English and matches the requested short/professional tone."
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Implement a Hero section that includes: (1) a fresh-fruit background image, (2) the tagline “Healthy Taste at Just ₹49”, and (3) the short description “Fresh, hygienic, and delicious fruit salad boxes made daily with high-quality fruits.”",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Hero section with fresh fruit background and tagline: “Healthy Taste at Just ₹49”",
+          "Short description: “Fresh, hygienic, and delicious fruit salad boxes made daily with high-quality fruits.”"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hero displays the exact tagline and description text provided.",
+        "Hero background uses a fruit-themed image (not a flat color) with legible text overlay (contrast/overlay applied as needed).",
+        "Hero content is vertically and horizontally well-aligned and remains readable on mobile."
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Add a bold, eye-catching price highlight section that prominently displays the text “Only ₹49 per Box”.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Price highlight section: “Only ₹49 per Box” (make it bold and eye-catching)"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The section contains the exact text “Only ₹49 per Box”.",
+        "The price highlight is visually emphasized (e.g., larger typography, strong weight, premium card/badge styling) without harming readability."
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Add a Menu section that lists the single item “Single Fruit Salad Box – ₹49”.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Menu section (Single Fruit Salad Box – ₹49)"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Menu section contains exactly one item with the exact text “Single Fruit Salad Box – ₹49”.",
+        "Menu layout remains clean and readable on mobile (no overflow or cramped alignment)."
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Add an “Order Now” call-to-action button that opens WhatsApp (WhatsApp-enabled). Implement the WhatsApp URL using the standard wa.me format and keep the phone number configurable via a single clearly-located frontend constant/config (use a placeholder number until the real number is provided).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Order Now button (WhatsApp enabled)"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Clicking/tapping “Order Now” opens WhatsApp (or WhatsApp Web) using a wa.me link.",
+        "The WhatsApp phone number is not hard-coded in multiple places; it is configurable from one constant/config location.",
+        "If a placeholder number is used, it is clearly marked in code for later replacement."
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Add a Contact section that includes a phone number and an Instagram link. Because the user did not provide actual values, use clearly marked placeholders and keep both values configurable via a single clearly-located frontend constant/config.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Contact section with phone number and Instagram link"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Contact section displays a phone number and an Instagram link (both may be placeholders).",
+        "Phone number and Instagram URL/handle are configurable from one constant/config location.",
+        "Instagram link opens in a new tab and uses safe link attributes (e.g., rel=\"noreferrer\")."
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Generate and include required static image assets (stored under frontend/public/assets/generated) and use them in the UI. Do not serve images through the backend.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Hero section with fresh fruit background"
+        ]
+      },
+      "acceptanceCriteria": [
+        "New images are present in frontend/public/assets/generated with the exact filenames specified in imageRequirements.required.",
+        "Hero section uses the generated fruit background image from static assets.",
+        "No backend endpoints are added/used for image delivery."
+      ]
+    }
+  ],
+  "constraints": [
+    "Frontend must use the existing React + TypeScript + Tailwind + shadcn + React Query stack.",
+    "Do not modify files under frontend/src/components/ui or other immutable paths listed in SYSTEM_CONTEXT; compose those components instead.",
+    "Do not add third-party authentication; use Internet Identity only if authentication is introduced (not required for this site).",
+    "Backend must remain a single Motoko actor if any backend changes are made (no backend changes are required for this request)."
+  ],
+  "nonGoals": [
+    "No e-commerce checkout, payments, or order management system beyond linking to WhatsApp.",
+    "No CMS/admin panel for editing content.",
+    "No real-time chat or messaging beyond the WhatsApp deep link.",
+    "No SEO/blog system beyond basic page content."
+  ],
+  "imageRequirements": {
+    "required": [
+      "Fresh fruit close-up background photo/illustration with clean premium look (fresh-fruit-hero-bg.dim_1920x1080.png)",
+      "Minimal premium wordmark logo text for “FRESH BITES 49” in green/soft orange on transparent background (fresh-bites-49-wordmark.dim_800x200.png)"
+    ],
+    "edits": []
+  },
+  "userProfileUpdate": {
+    "goalsToAdd": [],
+    "goalsToRemove": [],
+    "preferencesToAdd": [],
+    "preferencesToRemove": [],
+    "miscToAdd": [],
+    "miscToRemove": [],
+    "fieldsToSet": {},
+    "fieldsToDelete": []
+  }
+}
